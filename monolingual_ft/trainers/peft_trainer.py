@@ -16,6 +16,15 @@ from pathlib import Path
 
 import datasets
 import torch
+import torch._dynamo
+
+# PEFT's _enable_peft_forward_hooks uses a Python context manager (higher-order op)
+# that is incompatible with torch.compile's DDPOptimizer bucket-splitting pass when
+# running under accelerate multi-GPU launch. This must be set here (inside the
+# worker process) because env var / launcher-script patches are NOT inherited by
+# the child processes spawned by torch.distributed.elastic.
+torch._dynamo.config.optimize_ddp = False
+
 import transformers
 from peft import IA3Config, LoraConfig
 from transformers import AutoModelForCausalLM, AutoTokenizer, TrainerCallback

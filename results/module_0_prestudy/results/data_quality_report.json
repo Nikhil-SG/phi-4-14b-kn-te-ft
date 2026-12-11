@@ -1,0 +1,56 @@
+{
+  "verdict": "PASS",
+  "total_rows": 40000,
+  "total_english_rows": 16279,
+  "results": {
+    "File Integrity & Row Counts": "PASS",
+    "Schema Compliance": "PASS",
+    "ID Uniqueness & No Leakage": "PASS",
+    "Script Purity Analysis": "PASS",
+    "Subset Distribution": "PASS",
+    "Text Quality & Lengths": "PASS",
+    "Fine-Tuning Readiness": "PASS",
+    "Cross-Language Balance": "PASS",
+    "English Retention Data Quality": "PASS"
+  },
+  "all_issues": [
+    "kannada/train: Dolly_T proportion=59.7% seems off",
+    "telugu/train: Dolly_T proportion=59.7% seems off"
+  ],
+  "languages": {
+    "kannada": {
+      "total_rows": 20000,
+      "splits": {
+        "train": {
+          "row_count": 18000,
+          "mean_script_purity": 0.966
+        },
+        "val": {
+          "row_count": 1000,
+          "mean_script_purity": 0.9652
+        },
+        "test": {
+          "row_count": 1000,
+          "mean_script_purity": 0.9668
+        }
+      }
+    },
+    "telugu": {
+      "total_rows": 20000,
+      "splits": {
+        "train": {
+          "row_count": 18000,
+          "mean_script_purity": 0.9656
+        },
+        "val": {
+          "row_count": 1000,
+          "mean_script_purity": 0.9653
+        },
+        "test": {
+          "row_count": 1000,
+          "mean_script_purity": 0.9656
+        }
+      }
+    }
+  }
+}

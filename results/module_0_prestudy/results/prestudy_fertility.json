@@ -1,0 +1,56 @@
+{
+  "kannada": {
+    "label": "kannada",
+    "n_samples": 500,
+    "tokens_per_word": {
+      "mean": 14.4356,
+      "std": 2.6213,
+      "min": 3.5,
+      "max": 28.0
+    },
+    "byte_fallback_rate": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "unk_rate": {
+      "mean": 0.0,
+      "std": 0.0
+    }
+  },
+  "telugu": {
+    "label": "telugu",
+    "n_samples": 500,
+    "tokens_per_word": {
+      "mean": 13.3,
+      "std": 2.1599,
+      "min": 2.3333,
+      "max": 31.3333
+    },
+    "byte_fallback_rate": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "unk_rate": {
+      "mean": 0.0,
+      "std": 0.0
+    }
+  },
+  "english": {
+    "label": "english",
+    "n_samples": 499,
+    "tokens_per_word": {
+      "mean": 1.4251,
+      "std": 0.5624,
+      "min": 1.0,
+      "max": 7.0
+    },
+    "byte_fallback_rate": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "unk_rate": {
+      "mean": 0.0,
+      "std": 0.0
+    }
+  }
+}

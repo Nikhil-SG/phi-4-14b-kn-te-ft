@@ -1,0 +1,92 @@
+[
+  {
+    "experiment_id": "monolingual_ft_fft_kannada",
+    "technique": "fft",
+    "language": "kannada",
+    "chrf": 28.4561,
+    "trainable_params_M": 14659.51,
+    "peak_vram_gb": 32.03,
+    "on_frontier": true
+  },
+  {
+    "experiment_id": "monolingual_ft_fft_telugu",
+    "technique": "fft",
+    "language": "telugu",
+    "chrf": 29.0757,
+    "trainable_params_M": 14659.51,
+    "peak_vram_gb": 33.04,
+    "on_frontier": true
+  },
+  {
+    "experiment_id": "monolingual_ft_lora_kannada",
+    "technique": "lora",
+    "language": "kannada",
+    "chrf": 26.1067,
+    "trainable_params_M": 21.3,
+    "peak_vram_gb": 31.79,
+    "on_frontier": true
+  },
+  {
+    "experiment_id": "monolingual_ft_lora_telugu",
+    "technique": "lora",
+    "language": "telugu",
+    "chrf": 26.6634,
+    "trainable_params_M": 21.3,
+    "peak_vram_gb": 31.79,
+    "on_frontier": true
+  },
+  {
+    "experiment_id": "monolingual_ft_qlora_kannada",
+    "technique": "qlora",
+    "language": "kannada",
+    "chrf": 24.009,
+    "trainable_params_M": 21.3,
+    "peak_vram_gb": 12.21,
+    "on_frontier": false
+  },
+  {
+    "experiment_id": "monolingual_ft_qlora_telugu",
+    "technique": "qlora",
+    "language": "telugu",
+    "chrf": 24.4311,
+    "trainable_params_M": 21.3,
+    "peak_vram_gb": 12.21,
+    "on_frontier": false
+  },
+  {
+    "experiment_id": "monolingual_ft_dora_kannada",
+    "technique": "dora",
+    "language": "kannada",
+    "chrf": 26.7361,
+    "trainable_params_M": 21.71,
+    "peak_vram_gb": 31.79,
+    "on_frontier": true
+  },
+  {
+    "experiment_id": "monolingual_ft_dora_telugu",
+    "technique": "dora",
+    "language": "telugu",
+    "chrf": 27.4574,
+    "trainable_params_M": 21.71,
+    "peak_vram_gb": 31.79,
+    "on_frontier": true
+  },
+  {
+    "experiment_id": "monolingual_ft_ia3_kannada",
+    "technique": "ia3",
+    "language": "kannada",
+    "chrf": 24.5785,
+    "trainable_params_M": 0.72,
+    "peak_vram_gb": 31.79,
+    "on_frontier": true
+  },
+  {
+    "experiment_id": "monolingual_ft_ia3_telugu",
+    "technique": "ia3",
+    "language": "telugu",
+    "chrf": 24.4884,
+    "trainable_params_M": 0.72,
+    "peak_vram_gb": 31.79,
+    "on_frontier": false
+  }
+]

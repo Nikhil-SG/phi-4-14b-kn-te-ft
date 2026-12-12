@@ -1,0 +1,8 @@
+chrf: 29.0757
+composite_score: 0.8818
+experiment_id: monolingual_ft_fft_telugu
+language: telugu
+peak_vram_gb: 33.04
+rationale: 'Selected by multi-metric composite: chrF++(40%) + COMET(25%) + BERTScore(15%)
+  + LLMJudge(10%) + Efficiency(10%)'
+technique: fft

@@ -1,0 +1,7 @@
+chrf: 24.4311
+experiment_id: monolingual_ft_qlora_telugu
+language: telugu
+pareto_score: 2.0009
+peak_vram_gb: 12.21
+rationale: Selected by chrF++ / peak_vram_gb ratio across Monolingual FT runs
+technique: qlora
